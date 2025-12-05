@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "name": "Électronique",
+    "description": "Appareils électroniques et accessoires"
+  },
+  {
+    "id": 2,
+    "name": "Vêtements",
+    "description": "Vêtements pour hommes, femmes et enfants"
+  },
+  {
+    "id": 3,
+    "name": "Maison",
+    "description": "Meubles et décoration d'intérieur"
+  }
+]

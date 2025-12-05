@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Smartphone X",
+    "description": "Dernier modèle de smartphone",
+    "price": 899.99,
+    "categoryId": 1,
+    "stock": 50
+  },
+  {
+    "id": 2,
+    "name": "T-shirt en coton",
+    "description": "T-shirt confortable en coton bio",
+    "price": 24.99,
+    "categoryId": 2,
+    "stock": 200
+  },
+  {
+    "id": 3,
+    "name": "Table basse en bois",
+    "description": "Table basse design en bois massif",
+    "price": 149.99,
+    "categoryId": 3,
+    "stock": 15
+  }
+]
